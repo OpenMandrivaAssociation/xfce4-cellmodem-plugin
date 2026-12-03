@@ -3,7 +3,7 @@
 Summary:	Monitoring plugin for cellular modems
 Name:		xfce4-cellmodem-plugin
 Version:	0.0.5
-Release:	14
+Release:	15
 License:	GPLv2+
 Group:		Graphical desktop/Xfce
 Url:		https://goodies.xfce.org/projects/panel-plugins/xfce4-cellmodem-plugin
