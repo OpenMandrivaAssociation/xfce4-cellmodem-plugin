@@ -28,7 +28,7 @@ The cellmodem plugin is a monitoring plugin for cellular modems.
 
 %prep
 %setup -q
-%patch0 -p1
+%patch 0 -p1
 
 %build
 sed -i -e 's/AM_CONFIG_HEADER/AC_CONFIG_HEADERS/' configure.ac
